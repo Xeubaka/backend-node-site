@@ -1,0 +1,19 @@
+{
+  "name": "horus-awards-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Horus Awards API — vanilla Node.js + node:sqlite, zero runtime dependencies.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --experimental-sqlite server.js",
+    "migrate": "node --experimental-sqlite scripts/migrate.js",
+    "seed": "node --experimental-sqlite scripts/seed.js",
+    "test": "node --experimental-sqlite --test",
+    "test:coverage": "node --experimental-sqlite --test --experimental-test-coverage"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

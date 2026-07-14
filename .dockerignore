@@ -1,0 +1,10 @@
+node_modules
+coverage
+.nyc_output
+data
+uploads
+*.db
+*.db-*
+.env
+*.log
+test
